@@ -7,12 +7,13 @@ import { Light } from './Light'
 
 function App() {
   const [activeLight, setActiveLight] = useState<'red' | 'yellow' | 'green'>('green')
-  const [lightIndex, setLightIndex] = useState(2)
-  const lights: { color: 'red' | 'yellow' | 'green'; time: number; nextIndex: number }[] = [
-    { color: 'red', time: 2000, nextIndex: 2 },
-    { color: 'yellow', time: 1000, nextIndex: 0 },
-    { color: 'green', time: 5000, nextIndex: 1 }
-  ]
+  console.log('activeLight', activeLight)
+  // const [lightIndex, setLightIndex] = useState(2)
+  // const lights: { color: 'red' | 'yellow' | 'green'; time: number; nextIndex: number }[] = [
+  //   { color: 'red', time: 2000, nextIndex: 2 },
+  //   { color: 'yellow', time: 1000, nextIndex: 0 },
+  //   { color: 'green', time: 5000, nextIndex: 1 }
+  // ]
   return (
     <>
     <h1 className="text-3xl font-bold underline">

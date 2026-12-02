@@ -3,7 +3,12 @@ Windows
 nvm use $(Get-Content .nvmrc)
 npm run dev
 ```
+Initial design:
+Lights don't maintain their own activity to prevent rerenders of all lights when the active light changes. Only two lights will need to rerender
 
+Complicated n lights:
+Could do a generic solution to support more colors
+Could send an array of indices to be traversed each time a light activates to have different paths (possible inifinite loops here)
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

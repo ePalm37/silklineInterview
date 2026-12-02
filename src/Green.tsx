@@ -12,5 +12,5 @@ export function Green({ isActive, setActiveLight }: { isActive: boolean; setActi
     }
   }, [isActive])
 
-  return <div className={`inline-flex size-16 rounded-full bg-green-600 text-white font-semibold mx-4 opacity-${isActive ? '100' : '25'}`}></div>
+  return <div style={{ opacity: isActive ? 1 : 0.25 }} className="inline-flex size-16 rounded-full bg-green-600 text-white font-semibold mx-4"></div>
 }
