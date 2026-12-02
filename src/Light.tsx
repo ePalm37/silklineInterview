@@ -1,22 +1,11 @@
-import { useEffect, type JSX } from "react";
+import type { JSX } from "react/jsx-runtime";
 
-interface LightProps {
+export interface LightProps {
   isActive: boolean;
-  setLightIndex: (index: number) => void;
-  color: 'red' | 'yellow' | 'green';
-  time: number;
-  nextIndex: number;
+  color: 'red' | 'yellow' | 'green' ;
 }
-export function Light({ isActive, setLightIndex, color, time, nextIndex }: LightProps): JSX.Element {
-  const NEXT_LIGHT = nextIndex
-
-  useEffect(() => {
-    if (isActive) {
-      const timer = setTimeout(() => {
-        setLightIndex(NEXT_LIGHT)
-      }, time)
-      return () => clearTimeout(timer)
-    }
-  }, [isActive])
-  return <div style={{ opacity: isActive ? 1 : 0.25 }} className={`inline-flex size-16 rounded-full bg-${color}-600 text-white font-semibold mx-4`}></div>
+export function Light({ isActive, color }: LightProps): JSX.Element {
+  return <>
+  <div style={{ opacity: isActive ? 1 : 0.25 }} className={`inline-flex size-16 rounded-full bg-${color}-600 text-white font-semibold mx-4`}></div>
+  </>
 }
